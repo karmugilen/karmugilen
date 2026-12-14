@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/karmugilen"><img src="https://img.shields.io/badge/Always%20Be-Coding-2563EB?style=for-the-badge&logo=visualstudiocode&logoColor=white"/></a>
   <a href="https://github.com/karmugilen"><img src="https://komarev.com/ghpvc/?username=karmugilen&color=0284C7&style=for-the-badge&label=PROFILE+VIEWS"/></a>
-  <a href="https://kkarmugil.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Live-059669?style=for-the-badge&logo=safari&logoColor=white"/></a>
+  <a href="https://fairyfloss-code-canvas.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-Live-059669?style=for-the-badge&logo=safari&logoColor=white"/></a>
 </p>
 
 ---
@@ -18,7 +18,7 @@ Developer from India building tools, systems, and applications.
 
 - **Current Focus**: Multi-agent systems, data hiding algorithms, and native applications.
 - **Languages & Areas**: Python, Kotlin, Machine Learning / Steganography, Android tooling.
-- **Portfolio**: [kkarmugil.github.io/Portfolio](https://kkarmugil.github.io/Portfolio/)
+- **Portfolio**: [fairyfloss-code-canvas.pages.dev](https://fairyfloss-code-canvas.pages.dev/)
 - **GitHub**: [@karmugilen](https://github.com/karmugilen)
 
 ---
